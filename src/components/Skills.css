@@ -1,0 +1,118 @@
+.skills {
+  background: transparent;
+}
+
+.subsection-title {
+  font-size: 1.3rem;
+  color: #00d4ff;
+  margin-bottom: 25px;
+  font-weight: 600;
+  text-align: center;
+  font-family: 'Fira Code', monospace;
+}
+
+.key-skills {
+  margin-bottom: 50px;
+}
+
+.key-skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.key-skill-tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(0, 212, 255, 0.05);
+  border: 1px solid rgba(0, 212, 255, 0.15);
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 0.85rem;
+  color: #ccd6f6;
+  transition: all 0.3s ease;
+}
+
+.key-skill-tag:hover {
+  background: rgba(0, 212, 255, 0.1);
+  border-color: #00d4ff;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 20px rgba(0, 212, 255, 0.1);
+}
+
+.tag-dot {
+  width: 6px;
+  height: 6px;
+  background: #00d4ff;
+  border-radius: 50%;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.skill-category {
+  background: rgba(0, 212, 255, 0.03);
+  border: 1px solid rgba(0, 212, 255, 0.1);
+  border-radius: 16px;
+  padding: 25px;
+  transition: all 0.3s ease;
+}
+
+.skill-category:hover {
+  transform: translateY(-5px);
+  border-color: #00d4ff;
+  box-shadow: 0 10px 30px rgba(0, 212, 255, 0.1);
+}
+
+.category-title {
+  font-size: 0.85rem;
+  color: #00d4ff;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.category-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(0, 212, 255, 0.05);
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.skill-item:hover {
+  background: rgba(0, 212, 255, 0.15);
+  transform: scale(1.05);
+}
+
+.skill-icon {
+  font-size: 1.2rem;
+  color: #00d4ff;
+  display: flex;
+  align-items: center;
+}
+
+.skill-name {
+  font-size: 0.85rem;
+  color: #ccd6f6;
+}
+
+@media (max-width: 768px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
