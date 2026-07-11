@@ -46,7 +46,6 @@ const Navbar = () => {
     { id: 'experience', label: 'Experience' },
     { id: 'projects', label: 'Projects' },
     { id: 'education', label: 'Education' },
-    { id: 'contact', label: 'Contact' },
   ];
 
   return (
@@ -69,8 +68,16 @@ const Navbar = () => {
               </button>
             </li>
           ))}
-          
         </ul>
+
+        <div className="nav-right">
+          <button
+            className={`nav-connect-btn ${activeSection === 'contact' ? 'active' : ''}`}
+            onClick={() => handleNavClick('contact')}
+          >
+            Let's Connect
+          </button>
+        </div>
 
         <div className="hamburger" onClick={() => setIsOpen(!isOpen)}>
           {isOpen ? <FaTimes /> : <FaBars />}

@@ -1,64 +1,99 @@
-import React, { useState } from 'react';
-import { FaEnvelope, FaPhone, FaMapMarkerAlt, FaLinkedin, FaGithub, FaPaperPlane } from 'react-icons/fa';
+import React from 'react';
+import { 
+  FaEnvelope, 
+  FaLinkedin, 
+  FaGithub, 
+  FaFilePdf, 
+  FaMapMarkerAlt,
+  FaPhone,
+  FaCode,
+  FaCloud,
+  FaRocket,
+  FaHandshake,
+  FaExternalLinkAlt
+} from 'react-icons/fa';
+import { 
+  SiKubernetes, 
+  SiJenkins,
+  SiOpensourceinitiative 
+} from 'react-icons/si';
 import './Contact.css';
 
 const Contact = () => {
-  const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    subject: '',
-    message: '',
-  });
-  const [status, setStatus] = useState('');
-
-  const handleChange = (e) => {
-    setFormData({ ...formData, [e.target.name]: e.target.value });
-  };
-
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    // You can integrate EmailJS here
-    const mailtoLink = `mailto:snehalhingane1998@gmail.com?subject=${encodeURIComponent(
-      formData.subject
-    )}&body=${encodeURIComponent(
-      `Name: ${formData.name}\nEmail: ${formData.email}\n\n${formData.message}`
-    )}`;
-    window.location.href = mailtoLink;
-    setStatus('Message sent!');
-    setFormData({ name: '', email: '', subject: '', message: '' });
-  };
+  const interests = [
+    {
+      icon: <FaCode />,
+      title: 'DevOps Engineering',
+      description: 'CI/CD, Automation & Infrastructure'
+    },
+    {
+      icon: <FaCloud />,
+      title: 'Cloud Infrastructure',
+      description: 'AWS, Terraform & Scalable Solutions'
+    },
+    {
+      icon: <SiKubernetes />,
+      title: 'Kubernetes & Observability',
+      description: 'Container Orchestration & Monitoring'
+    },
+    {
+      icon: <SiJenkins />,
+      title: 'Build & Release Engineering',
+      description: 'Pipeline Optimization & Deployment'
+    },
+    {
+      icon: <SiOpensourceinitiative />,
+      title: 'Open Source Collaboration',
+      description: 'Contributing to DevOps Tools'
+    }
+  ];
 
   const contactInfo = [
     {
       icon: <FaEnvelope />,
-      title: 'Email',
+      label: 'Email',
       value: 'snehalhingane1998@gmail.com',
-      link: 'mailto:snehalhingane1998@gmail.com',
+      href: 'mailto:snehalhingane1998@gmail.com',
+      display: 'snehalhingane1998@gmail.com'
     },
     {
       icon: <FaPhone />,
-      title: 'Phone',
+      label: 'Phone',
       value: '+91-9702908458',
-      link: 'tel:+919702908458',
+      href: 'tel:+919702908458',
+      display: '+91 9702908458'
     },
     {
       icon: <FaMapMarkerAlt />,
-      title: 'Location',
+      label: 'Location',
       value: 'Mumbai, India',
-      link: null,
-    },
+      href: null,
+      display: 'Mumbai, India'
+    }
+  ];
+
+  const socialLinks = [
     {
       icon: <FaLinkedin />,
-      title: 'LinkedIn',
-      value: 'Connect on LinkedIn',
-      link: 'https://linkedin.com/in/snehalhingane',
+      label: 'LinkedIn',
+      href: 'https://www.linkedin.com/in/snehal-hingane-a4b14217b/',
+      color: '#0077b5',
+      isResume: false
     },
     {
       icon: <FaGithub />,
-      title: 'GitHub',
-      value: 'View GitHub Profile',
-      link: 'https://github.com/snehalhingane',
+      label: 'GitHub',
+      href: 'https://github.com/snehalhingane',
+      color: '#333',
+      isResume: false
     },
+    {
+      icon: <FaFilePdf />,
+      label: 'Resume',
+      href: `${process.env.PUBLIC_URL}/Snehal_Hingane_Resume.pdf`,
+      color: '#ff6b6b',
+      isResume: true
+    }
   ];
 
   return (
@@ -70,95 +105,90 @@ const Contact = () => {
           </h2>
         </div>
 
-        <div className="contact-content">
-          <div className="contact-info" data-aos="fade-right">
-            <h3>Let's Connect</h3>
-            <p>
-              Feel free to reach out for collaborations, opportunities, or just a friendly chat
-              about DevOps and cloud technologies!
-            </p>
+        <div className="contact-grid">
+          {/* Left Side - Interests */}
+          <div className="interests-section" data-aos="fade-right">
+            <div className="interests-header">
+              <FaHandshake className="handshake-icon" />
+              <div>
+                <h3>Let's Build Something Amazing!</h3>
+                <p>I'm always interested in discussing:</p>
+              </div>
+            </div>
 
-            <div className="contact-cards">
-              {contactInfo.map((info, index) => (
-                <a
-                  href={info.link || '#'}
+            <div className="interests-grid">
+              {interests.map((interest, index) => (
+                <div 
+                  className="interest-card" 
                   key={index}
-                  className="contact-card"
-                  target={info.link?.startsWith('http') ? '_blank' : '_self'}
-                  rel="noopener noreferrer"
+                  data-aos="zoom-in"
+                  data-aos-delay={index * 100}
                 >
-                  <div className="contact-card-icon">{info.icon}</div>
-                  <div className="contact-card-info">
-                    <h4>{info.title}</h4>
-                    <p>{info.value}</p>
+                  <div className="interest-icon">
+                    {interest.icon}
                   </div>
-                </a>
+                  <div className="interest-content">
+                    <h4>{interest.title}</h4>
+                    <p>{interest.description}</p>
+                  </div>
+                </div>
               ))}
             </div>
           </div>
 
-          <div className="contact-form-wrapper" data-aos="fade-left">
-            <form className="contact-form" onSubmit={handleSubmit}>
-              <div className="form-row">
-                <div className="form-group">
-                  <label htmlFor="name">Name</label>
-                  <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    value={formData.name}
-                    onChange={handleChange}
-                    placeholder="Your Name"
-                    required
-                  />
+          {/* Right Side - Contact Info */}
+          <div className="contact-info-section" data-aos="fade-left">
+            <div className="contact-card">
+              <h3 className="contact-card-title">
+                <FaRocket className="title-icon" />
+                Reach Out
+              </h3>
+
+              <div className="contact-details">
+                {contactInfo.map((info, index) => (
+                  <div className="contact-item" key={index}>
+                    <div className="contact-item-icon">
+                      {info.icon}
+                    </div>
+                    <div className="contact-item-content">
+                      <span className="contact-label">{info.label}</span>
+                      {info.href ? (
+                        <a href={info.href} className="contact-value">
+                          {info.display}
+                        </a>
+                      ) : (
+                        <span className="contact-value">{info.display}</span>
+                      )}
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              <div className="social-links">
+                <p className="social-title">Connect with me:</p>
+                <div className="social-buttons">
+                  {socialLinks.map((social, index) => (
+                    <a
+                      key={index}
+                      href={social.href}
+                      className="social-button"
+                      target={social.isResume ? '_blank' : (social.href.startsWith('http') ? '_blank' : '_self')}
+                      rel="noopener noreferrer"
+                      style={{ '--hover-color': social.color }}
+                    >
+                      <span className="social-icon">{social.icon}</span>
+                      <span className="social-label">{social.label}</span>
+                      {social.isResume && <FaExternalLinkAlt className="external-icon" />}
+                    </a>
+                  ))}
                 </div>
-                <div className="form-group">
-                  <label htmlFor="email">Email</label>
-                  <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    value={formData.email}
-                    onChange={handleChange}
-                    placeholder="Your Email"
-                    required
-                  />
-                </div>
               </div>
 
-              <div className="form-group">
-                <label htmlFor="subject">Subject</label>
-                <input
-                  type="text"
-                  id="subject"
-                  name="subject"
-                  value={formData.subject}
-                  onChange={handleChange}
-                  placeholder="Subject"
-                  required
-                />
+              <div className="availability-badge">
+                <span className="pulse-dot"></span>
+                <span>Available for opportunities</span>
               </div>
-
-              <div className="form-group">
-                <label htmlFor="message">Message</label>
-                <textarea
-                  id="message"
-                  name="message"
-                  value={formData.message}
-                  onChange={handleChange}
-                  placeholder="Your Message"
-                  rows="5"
-                  required
-                ></textarea>
-              </div>
-
-              <button type="submit" className="submit-btn">
-                <FaPaperPlane />
-                Send Message
-              </button>
-
-              {status && <p className="form-status">{status}</p>}
-            </form>
+            </div>
           </div>
         </div>
       </div>

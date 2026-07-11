@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { FaGithub, FaLinkedin, FaEnvelope, FaPhone, FaMapMarkerAlt } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaEnvelope, FaPhone, FaMapMarkerAlt, FaDownload } from 'react-icons/fa';
 import './Hero.css';
 
 const Hero = () => {
@@ -39,6 +39,15 @@ const Hero = () => {
     const timer = setTimeout(handleTyping, typingSpeed);
     return () => clearTimeout(timer);
   }, [text, isDeleting, loopNum, typingSpeed, titles]);
+
+  const handleDownload = () => {
+    const link = document.createElement('a');
+    link.href = `${process.env.PUBLIC_URL}/Snehal_Hingane_Resume.pdf`;
+    link.download = 'Snehal_Hingane_Resume.pdf';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  };
 
   return (
     <section id="home" className="hero">
@@ -81,21 +90,20 @@ const Hero = () => {
             <a href="#contact" className="btn-primary">
               Get In Touch
             </a>
-            <a
-              href="/Portfolio/Snehal_Hingane_Resume.pdf"
+            <button
+              onClick={handleDownload}
               className="btn-secondary"
-              target="_blank"
-              rel="noopener noreferrer"
             >
+              <FaDownload className="btn-icon" />
               Download CV
-            </a>
+            </button>
           </div>
 
           <div className="hero-socials">
             <a href="https://github.com/snehalhingane" target="_blank" rel="noopener noreferrer" className="social-link">
               <FaGithub />
             </a>
-            <a href="https://linkedin.com/in/snehalhingane" target="_blank" rel="noopener noreferrer" className="social-link">
+            <a href="https://www.linkedin.com/in/snehal-hingane-a4b14217b/" target="_blank" rel="noopener noreferrer" className="social-link">
               <FaLinkedin />
             </a>
             <a href="mailto:snehalhingane1998@gmail.com" className="social-link">
