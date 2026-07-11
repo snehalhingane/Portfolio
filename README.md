@@ -1,70 +1,112 @@
-# Getting Started with Create React App
+# Hi, I'm Snehal Hingane
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Senior DevOps Engineer | CI/CD Specialist | Cloud & Infrastructure Engineer
 
-## Available Scripts
+I am a Senior DevOps Engineer based in Mumbai, India, with 5+ years of experience designing, implementing, and optimizing CI/CD pipelines, cloud infrastructure, automation workflows, and observability platforms.
 
-In the project directory, you can run:
+My work focuses on improving system reliability, accelerating software delivery, reducing manual effort, and helping engineering teams build, release, and monitor applications with confidence.
 
-### `npm start`
+## About Me
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Currently working as a Senior DevOps Engineer at Nasdaq
+- Previously worked as a Build and Release Engineer at Calypso Technology Pvt Ltd
+- Built and maintained DevOps tools and infrastructure for 100+ R&D team members
+- Designed and implemented 20+ custom Jenkins delivery pipelines
+- Automated manual and BAU tasks using Python and Shell scripting
+- Improved release cycles, developer productivity, system stability, and monitoring coverage
+- Passionate about DevOps, automation, cloud infrastructure, Kubernetes, and observability
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Core Skills
 
-### `npm test`
+- CI/CD pipeline design and implementation
+- Build and release engineering
+- Infrastructure as Code
+- Containerization and orchestration
+- Cloud infrastructure on AWS
+- Monitoring, alerting, and observability
+- Configuration management
+- DevSecOps and security compliance
+- System reliability and performance optimization
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Tools & Technologies
 
-### `npm run build`
+**Scripting:** Python, Shell, Bash  
+**CI/CD:** Jenkins, ArgoCD  
+**Containers:** Docker, Kubernetes  
+**Cloud:** AWS, EC2, S3, VPC, Auto Scaling  
+**IaC & Automation:** Terraform, Ansible  
+**Monitoring:** Grafana, Prometheus, StackState, InfluxDB  
+**Version Control:** Git, GitHub, Gerrit  
+**DevOps Tools:** Nexus, Artifactory, SonarQube, Jira  
+**Platforms:** Linux, Unix, MongoDB
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Experience
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Senior DevOps Engineer
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+**Nasdaq** | April 2024 - Present  
+Andheri, India
 
-### `npm run eject`
+Working on DevOps platform engineering, CI/CD optimization, infrastructure automation, system reliability, observability stack upgrades, and secure toolchain operations.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Build and Release Engineer
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+**Calypso Technology Pvt Ltd** | October 2020 - April 2024  
+Andheri, India
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Worked on build and release automation, Jenkins pipeline development, DevOps tool administration, infrastructure support, environment standardization, monitoring, and security integrations.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Key Projects
 
-## Learn More
+### Jenkins Upgrade & Observability Stack Upgrade
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Upgraded Jenkins and observability platform components while improving platform stability, security, and operational reliability.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Real-Time CI/CD Pipeline on Jenkins with Gerrit
 
-### Code Splitting
+Delivered an end-to-end CI/CD workflow using Jenkins, Gerrit, Docker, database management, server management, and orchestration to streamline the DevOps process.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Observability Stack for DevOps
 
-### Analyzing the Bundle Size
+Designed and implemented monitoring solutions using Grafana and Prometheus to identify performance bottlenecks, improve dashboards, and increase system availability.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## Portfolio
 
-### Making a Progressive Web App
+This repository contains my personal portfolio website built with React.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Live site: [https://snehalhingane.github.io/Portfolio](https://snehalhingane.github.io/Portfolio)
 
-### Advanced Configuration
+## Run Locally
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```bash
+npm install
+npm start
+```
 
-### Deployment
+The app will run at:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```bash
+http://localhost:3000
+```
 
-### `npm run build` fails to minify
+## Build
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```bash
+npm run build
+```
+
+## Deploy
+```bash
+npm run deploy
+```
+
+## Connect With Me
+
+- GitHub: [github.com/snehalhingane](https://github.com/snehalhingane)
+- LinkedIn: [Snehal Hingane](https://www.linkedin.com/in/snehal-hingane-a4b14217b/)
+- Email: [snehalhingane1998@gmail.com](mailto:snehalhingane1998@gmail.com)
+- Location: Mumbai, India
+
+---
+
+Thanks for visiting my profile.
