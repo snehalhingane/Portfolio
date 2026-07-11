@@ -35,7 +35,13 @@ const Navbar = () => {
       const offset = 80;
       const elementPosition = element.getBoundingClientRect().top;
       const offsetPosition = elementPosition + window.pageYOffset - offset;
+      
       window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+      
+      // Clean URL by removing hash
+      setTimeout(() => {
+        window.history.pushState(null, '', `${process.env.PUBLIC_URL || '/Portfolio'}`);
+      }, 100);
     }
   };
 

@@ -27,7 +27,7 @@ const Footer = () => {
             <a href="https://github.com/snehalhingane" target="_blank" rel="noopener noreferrer">
               <FaGithub />
             </a>
-            <a href="https://linkedin.com/in/snehalhingane" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.linkedin.com/in/snehal-hingane-a4b14217b/" target="_blank" rel="noopener noreferrer">
               <FaLinkedin />
             </a>
             <a href="mailto:snehalhingane1998@gmail.com">

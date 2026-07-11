@@ -4,7 +4,7 @@ import './About.css';
 
 const About = () => {
   const highlights = [
-    { icon: <FaCogs />, title: 'CI/CD Pipelines', desc: '20+ custom delivery pipelines built' },
+    { icon: <FaCogs />, title: 'CI/CD Pipelines', desc: '50+ custom delivery pipelines built' },
     { icon: <FaDocker />, title: 'Containerization', desc: 'Docker & Kubernetes expertise' },
     { icon: <FaCloud />, title: 'Cloud (AWS)', desc: 'EC2, S3, VPC, Auto Scaling' },
     { icon: <FaServer />, title: 'Infrastructure', desc: 'Terraform & Ansible IaC' },
@@ -48,7 +48,7 @@ const About = () => {
                 <span className="stat-label">Years Experience</span>
               </div>
               <div className="stat-item">
-                <span className="stat-number">20+</span>
+                <span className="stat-number">50+</span>
                 <span className="stat-label">Pipelines Built</span>
               </div>
               <div className="stat-item">

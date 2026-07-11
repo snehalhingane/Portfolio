@@ -49,6 +49,23 @@ const Hero = () => {
     document.body.removeChild(link);
   };
 
+  const handleContactClick = (e) => {
+    e.preventDefault();
+    const element = document.getElementById('contact');
+    if (element) {
+      const offset = 80;
+      const elementPosition = element.getBoundingClientRect().top;
+      const offsetPosition = elementPosition + window.pageYOffset - offset;
+      
+      window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+      
+      // Clean URL by removing hash
+      setTimeout(() => {
+        window.history.pushState(null, '', `${process.env.PUBLIC_URL || '/Portfolio'}`);
+      }, 100);
+    }
+  };
+
   return (
     <section id="home" className="hero">
       <div className="hero-container">
@@ -87,9 +104,9 @@ const Hero = () => {
           </div>
 
           <div className="hero-cta">
-            <a href="#contact" className="btn-primary">
+            <button onClick={handleContactClick} className="btn-primary">
               Get In Touch
-            </a>
+            </button>
             <button
               onClick={handleDownload}
               className="btn-secondary"
