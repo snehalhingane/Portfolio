@@ -4,8 +4,9 @@ import {
 } from 'react-icons/fa';
 import {
   SiKubernetes, SiTerraform, SiAnsible, SiGrafana, SiPrometheus,
-  SiMongodb, SiArgo, SiJira, SiGnubash, SiSonarqubeserver,
+  SiMongodb, SiArgo, SiJira, SiGnubash,
 } from 'react-icons/si';
+import { VscCode } from 'react-icons/vsc'; // For SonarQube alternative
 import './Skills.css';
 
 const Skills = () => {
@@ -61,7 +62,7 @@ const Skills = () => {
     {
       title: 'Code Quality & Other Tools',
       skills: [
-        { name: 'SonarQube', icon: <SiSonarqubeserver /> },
+        { name: 'SonarQube', icon: <VscCode /> }, // Changed icon
         { name: 'MongoDB', icon: <SiMongodb /> },
         { name: 'Jira', icon: <SiJira /> },
         { name: 'Linux', icon: <FaLinux /> },

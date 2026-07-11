@@ -35,7 +35,13 @@ const Navbar = () => {
       const offset = 80;
       const elementPosition = element.getBoundingClientRect().top;
       const offsetPosition = elementPosition + window.pageYOffset - offset;
+      
       window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+      
+      // Clean URL by removing hash
+      setTimeout(() => {
+        window.history.pushState(null, '', `${process.env.PUBLIC_URL || '/Portfolio'}`);
+      }, 100);
     }
   };
 
@@ -46,7 +52,6 @@ const Navbar = () => {
     { id: 'experience', label: 'Experience' },
     { id: 'projects', label: 'Projects' },
     { id: 'education', label: 'Education' },
-    { id: 'contact', label: 'Contact' },
   ];
 
   return (
@@ -69,8 +74,16 @@ const Navbar = () => {
               </button>
             </li>
           ))}
-          
         </ul>
+
+        <div className="nav-right">
+          <button
+            className={`nav-connect-btn ${activeSection === 'contact' ? 'active' : ''}`}
+            onClick={() => handleNavClick('contact')}
+          >
+            Let's Connect
+          </button>
+        </div>
 
         <div className="hamburger" onClick={() => setIsOpen(!isOpen)}>
           {isOpen ? <FaTimes /> : <FaBars />}
